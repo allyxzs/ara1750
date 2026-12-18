@@ -1,0 +1,70 @@
+{
+  "sessions": [
+    {
+      "spot": "Praia do Farol",
+      "date": "2026-12-10",
+      "swell_m": 1.4,
+      "period_s": 11,
+      "wind_kmh": 8,
+      "wind": "offshore",
+      "tide": "mid",
+      "waves": 18,
+      "rating": 5
+    },
+    {
+      "spot": "Praia do Farol",
+      "date": "2026-12-12",
+      "swell_m": 0.7,
+      "period_s": 7,
+      "wind_kmh": 22,
+      "wind": "onshore",
+      "tide": "high",
+      "waves": 6,
+      "rating": 2
+    },
+    {
+      "spot": "Ponta Verde",
+      "date": "2026-12-14",
+      "swell_m": 1.9,
+      "period_s": 13,
+      "wind_kmh": 6,
+      "wind": "offshore",
+      "tide": "mid",
+      "waves": 24,
+      "rating": 5
+    },
+    {
+      "spot": "Ponta Verde",
+      "date": "2026-12-15",
+      "swell_m": 1.1,
+      "period_s": 9,
+      "wind_kmh": 14,
+      "wind": "cross",
+      "tide": "low",
+      "waves": 12,
+      "rating": 3
+    },
+    {
+      "spot": "Baía Serena",
+      "date": "2026-12-16",
+      "swell_m": 0.5,
+      "period_s": 8,
+      "wind_kmh": 5,
+      "wind": "offshore",
+      "tide": "mid",
+      "waves": 15,
+      "rating": 4
+    },
+    {
+      "spot": "Baía Serena",
+      "date": "2026-12-17",
+      "swell_m": 2.6,
+      "period_s": 12,
+      "wind_kmh": 30,
+      "wind": "onshore",
+      "tide": "low",
+      "waves": 4,
+      "rating": 1
+    }
+  ]
+}
